@@ -1,0 +1,9 @@
+target/
+reports/
+hospitronicclg-admin/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+src/test/resources/config.properties

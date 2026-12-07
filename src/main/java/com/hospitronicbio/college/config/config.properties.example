@@ -1,0 +1,13 @@
+base.url=https://college.hospitronicbio.com/
+admin.email=your-admin-email@example.com
+admin.password=CHANGE_ME
+use.fill.credentials.button=false
+browser=chrome
+headless=false
+explicit.wait.seconds=20
+page.load.timeout.seconds=45
+keep.signed.in=true
+# Full CRUD tests write to the live site; enable with -Dcrud=true or run-tests.ps1 -Crud
+crud=false
+crud.prefix=AutoTest
+crud.negative=true

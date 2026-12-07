@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="College Admin ERP Automation Suite" verbose="1">
+    <test name="College Administration Workflows">
+        <classes>
+            <class name="com.hospitronicbio.college.tests.LoginTest"/>
+            <class name="com.hospitronicbio.college.tests.AcademicSetupWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.FacultyStaffWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.StudentDirectoryWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.TimetableScheduleWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.ClinicalPracticalWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.ExaminationsResultsWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.AssessmentsTestsWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.AssignmentsWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.CentralLibraryWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.CampusBroadcastWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.StudentDoubtsWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.HelpdeskWorkflowTest"/>
+            <class name="com.hospitronicbio.college.tests.AdministrationWorkflowTest"/>
+        </classes>
+    </test>
+</suite>
